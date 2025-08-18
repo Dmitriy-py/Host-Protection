@@ -22,3 +22,10 @@
 
 В качестве ответа пришлите снимки экрана с поэтапным выполнением задания.
 
+<img width="1920" height="1080" alt="Снимок экрана (1226)" src="https://github.com/user-attachments/assets/31e7261d-3359-4a0b-879c-c2c1aeea4f31" />
+
+<img width="1920" height="1080" alt="Снимок экрана (1227)" src="https://github.com/user-attachments/assets/5a9484ae-d6b2-4ec5-92b5-83d21782ea2e" />
+
+<img width="1920" height="1080" alt="Снимок экрана (1228)" src="https://github.com/user-attachments/assets/9e858c98-a774-4359-8706-ee9b326258fd" />
+
+<img width="1920" height="1080" alt="Снимок экрана (1229)" src="https://github.com/user-attachments/assets/88fb1cf3-44c1-41a0-af2c-0de3f4d136f9" />
